@@ -3,7 +3,8 @@
  * Handles all API calls to FastAPI backend
  */
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000'
+// Hardcoded for development - backend always runs on port 8000
+const API_URL = 'http://localhost:8000'
 
 /**
  * Generic API call handler
